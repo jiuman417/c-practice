@@ -6,4 +6,4 @@
 - '学习结构体和数组运用.md '—— 这是介绍task的每一个代码题目
 
 # 我始终相信，别人可以凭努力做到的事，我也一样可以！
-'**I always believe that, if others can achieve sommething through hard work, so can I.**'
+# '**I always believe that, if others can achieve sommething through hard work, so can I.**'
